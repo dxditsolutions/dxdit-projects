@@ -1,0 +1,5 @@
+# Impiedica executarea de scripturi in folderul de upload-uri
+<FilesMatch "\.(php|php\d|phtml|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
